@@ -1,0 +1,10 @@
+<img src="img/programming-language-training-web-banner-free-vector.jpg" alt="" />
+<section class="flex flex-wrap justify-center gap-8 mx-4 my-4 p-2">
+  @for (proyecto of proyecto; track proyecto.id) {
+    <article class="w-1/4 flex flex-col items-center text-center">
+      <img [src]="proyecto.imagen" [alt]="proyecto.nombreProyecto" />
+      <h3>{{ proyecto.nombreProyecto }}</h3>
+      <p>{{ proyecto.herramientaUsada }}</p>
+    </article>
+  }
+</section>
